@@ -13,7 +13,7 @@
   },
   {
     "id": 2,
-    "image": "https://i.ibb.co.com/nqGwh51y/pexels-ivan-samkov-4989136.jpg",
+    "image": "https://i.ibb.co.com/8Ls6K3mH/pexels-karolina-grabowska-5207116.jpg",
     "name": "Dr. Nazma Akter",
     "education": "MBBS, DGO",
     "speciality": "Gynecology",
@@ -25,7 +25,7 @@
   },
   {
     "id": 3,
-    "image": "https://i.ibb.co.com/8Ls6K3mH/pexels-karolina-grabowska-5207116.jpg",
+    "image": "https://i.ibb.co.com/nqGwh51y/pexels-ivan-samkov-4989136.jpg",
     "name": "Dr. Rakibul Islam",
     "education": "MBBS, MS (Orthopedics)",
     "speciality": "Orthopedic Surgery",
@@ -49,7 +49,7 @@
   },
   {
     "id": 5,
-    "image": "https://i.ibb.co.com/JRXqzgRf/pexels-michael-berdyugin-79377620-8704152.jpg",
+    "image": "https://i.ibb.co.com/My0Zh35r/pexels-mikhail-nilov-7469493.jpg",
     "name": "Dr. Kamrul Hasan",
     "education": "MBBS, FCPS (Surgery)",
     "speciality": "General Surgery",
@@ -61,7 +61,7 @@
   },
   {
     "id": 6,
-    "image": "https://i.ibb.co.com/My0Zh35r/pexels-mikhail-nilov-7469493.jpg",
+    "image": "https://i.ibb.co.com/JRXqzgRf/pexels-michael-berdyugin-79377620-8704152.jpg",
     "name": "Dr. Nusrat Jahan",
     "education": "MBBS, MD (Dermatology)",
     "speciality": "Dermatology",
@@ -74,7 +74,7 @@
   {
     "id": 7,
     "image": "https://i.ibb.co.com/8gPcYHj2/pexels-mix-and-match-studio-2662809-4930708.jpg",
-    "name": "Dr. Mahmud Alam",
+    "name": "Dr. Mahmuda Alam",
     "education": "MBBS, FCPS (ENT)",
     "speciality": "ENT",
     "experience": "11 years",
@@ -98,7 +98,7 @@
   {
     "id": 9,
     "image": "https://i.ibb.co.com/wrrxtPDL/pexels-shkrabaanthony-6749770.jpg",
-    "name": "Dr. Imran Kabir",
+    "name": "Dr. Simran Kabir",
     "education": "MBBS, MD (Nephrology)",
     "speciality": "Nephrology",
     "experience": "7 years",
@@ -134,7 +134,7 @@
   {
     "id": 12,
     "image": "https://i.ibb.co.com/YThrXZ79/pexels-tima-miroshnichenko-8376270.jpg",
-    "name": "Dr. Laila Begum",
+    "name": "Dr. Jon Rechard",
     "education": "MBBS, MD (Psychiatry)",
     "speciality": "Psychiatry",
     "experience": "15 years",
