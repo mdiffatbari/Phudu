@@ -1,0 +1,135 @@
+[
+    {
+      "image": "https://i.ibb.co.com/27x4SVKG/pexels-gustavo-fring-5888160.jpg",
+      "name": "Dr. Arif Hossain",
+      "education": "MBBS, FCPS (Medicine)",
+      "speciality": "Internal Medicine",
+      "experience": "12 years",
+      "registrationNumber": "BMC-10234",
+      "availableDays": ["Sunday", "Tuesday", "Thursday"],
+      "workingHospital": "Dhaka Medical College Hospital",
+      "fee": 700
+    },
+    {
+      "image": "https://i.ibb.co.com/nqGwh51y/pexels-ivan-samkov-4989136.jpg",
+      "name": "Dr. Nazma Akter",
+      "education": "MBBS, DGO",
+      "speciality": "Gynecology",
+      "experience": "8 years",
+      "registrationNumber": "BMC-10476",
+      "availableDays": ["Monday", "Wednesday", "Saturday"],
+      "workingHospital": "Ibn Sina Hospital",
+      "fee": 600
+    },
+    {
+      "image": "https://i.ibb.co.com/8Ls6K3mH/pexels-karolina-grabowska-5207116.jpg",
+      "name": "Dr. Rakibul Islam",
+      "education": "MBBS, MS (Orthopedics)",
+      "speciality": "Orthopedic Surgery",
+      "experience": "10 years",
+      "registrationNumber": "BMC-10788",
+      "availableDays": ["Sunday", "Tuesday", "Friday"],
+      "workingHospital": "United Hospital",
+      "fee": 800
+    },
+    {
+      "image": "https://i.ibb.co.com/KzRdY2d1/pexels-klaus-nielsen-6303602.jpg",
+      "name": "Dr. Farhana Chowdhury",
+      "education": "MBBS, MD (Cardiology)",
+      "speciality": "Cardiology",
+      "experience": "14 years",
+      "registrationNumber": "BMC-10899",
+      "availableDays": ["Monday", "Thursday"],
+      "workingHospital": "Labaid Cardiac Hospital",
+      "fee": 900
+    },
+    {
+      "image": "https://i.ibb.co.com/JRXqzgRf/pexels-michael-berdyugin-79377620-8704152.jpg",
+      "name": "Dr. Kamrul Hasan",
+      "education": "MBBS, FCPS (Surgery)",
+      "speciality": "General Surgery",
+      "experience": "9 years",
+      "registrationNumber": "BMC-11012",
+      "availableDays": ["Wednesday", "Friday", "Saturday"],
+      "workingHospital": "Square Hospital",
+      "fee": 750
+    },
+    {
+      "image": "https://i.ibb.co.com/My0Zh35r/pexels-mikhail-nilov-7469493.jpg",
+      "name": "Dr. Nusrat Jahan",
+      "education": "MBBS, MD (Dermatology)",
+      "speciality": "Dermatology",
+      "experience": "6 years",
+      "registrationNumber": "BMC-11234",
+      "availableDays": ["Tuesday", "Thursday"],
+      "workingHospital": "Evercare Hospital Dhaka",
+      "fee": 500
+    },
+    {
+      "image": "https://i.ibb.co.com/8gPcYHj2/pexels-mix-and-match-studio-2662809-4930708.jpg",
+      "name": "Dr. Mahmud Alam",
+      "education": "MBBS, FCPS (ENT)",
+      "speciality": "ENT",
+      "experience": "11 years",
+      "registrationNumber": "BMC-11456",
+      "availableDays": ["Sunday", "Monday", "Wednesday"],
+      "workingHospital": "Popular Diagnostic Center",
+      "fee": 650
+    },
+    {
+      "image": "https://i.ibb.co.com/HL83Xdsf/pexels-shkrabaanthony-5214950.jpg",
+      "name": "Dr. Salma Rahman",
+      "education": "MBBS, MD (Neurology)",
+      "speciality": "Neurology",
+      "experience": "13 years",
+      "registrationNumber": "BMC-11678",
+      "availableDays": ["Tuesday", "Friday"],
+      "workingHospital": "National Institute of Neurosciences",
+      "fee": 1000
+    },
+    {
+      "image": "https://i.ibb.co.com/wrrxtPDL/pexels-shkrabaanthony-6749770.jpg",
+      "name": "Dr. Imran Kabir",
+      "education": "MBBS, MD (Nephrology)",
+      "speciality": "Nephrology",
+      "experience": "7 years",
+      "registrationNumber": "BMC-11890",
+      "availableDays": ["Monday", "Thursday", "Saturday"],
+      "workingHospital": "BSMMU",
+      "fee": 700
+    },
+    {
+      "image": "https://i.ibb.co.com/rRWWj8Mv/pexels-thirdman-7659874.jpg",
+      "name": "Dr. Rehana Sultana",
+      "education": "MBBS, FCPS (Pediatrics)",
+      "speciality": "Pediatrics",
+      "experience": "10 years",
+      "registrationNumber": "BMC-12101",
+      "availableDays": ["Sunday", "Tuesday", "Thursday"],
+      "workingHospital": "Shishu Hospital",
+      "fee": 550
+    },
+    {
+      "image": "https://i.ibb.co.com/f7Vktt5/pexels-tima-miroshnichenko-6234601.jpg",
+      "name": "Dr. Sohail Anwar",
+      "education": "MBBS, MS (Urology)",
+      "speciality": "Urology",
+      "experience": "5 years",
+      "registrationNumber": "BMC-12345",
+      "availableDays": ["Wednesday", "Friday"],
+      "workingHospital": "Anwer Khan Modern Medical College Hospital",
+      "fee": 600
+    },
+    {
+      "image": "https://i.ibb.co.com/YThrXZ79/pexels-tima-miroshnichenko-8376270.jpg",
+      "name": "Dr. Laila Begum",
+      "education": "MBBS, MD (Psychiatry)",
+      "speciality": "Psychiatry",
+      "experience": "15 years",
+      "registrationNumber": "BMC-12567",
+      "availableDays": ["Monday", "Thursday", "Saturday"],
+      "workingHospital": "National Institute of Mental Health",
+      "fee": 850
+    }
+  ]
+  

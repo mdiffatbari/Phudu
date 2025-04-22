@@ -38,10 +38,10 @@ const Footer = () => {
                 </div>
 
                 <div className="footer-social-icons flex justify-center gap-4">
-                    <a href=""><img className='w-7' src={Facebook} alt="" /></a>
-                    <a href=""><img className='w-7' src={X} alt="" /></a>
-                    <a href=""><img className='w-7' src={LinkedIn} alt="" /></a>
-                    <a href=""><img className='w-7' src={Youtube} alt="" /></a>
+                    <a href="https://www.google.com/" target='blank'><img className='w-7' src={Facebook} alt="" /></a>
+                    <a href="https://www.google.com/" target='blank'><img className='w-7' src={X} alt="" /></a>
+                    <a href="https://www.google.com/" target='blank'><img className='w-7' src={LinkedIn} alt="" /></a>
+                    <a href="https://www.google.com/" target='blank'><img className='w-7' src={Youtube} alt="" /></a>
                 </div>
             </div>
         </div>
