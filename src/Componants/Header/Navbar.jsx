@@ -1,5 +1,6 @@
 import React from 'react';
 import Logo from '../../assets/logo.png';
+import { Link } from 'react-router';
 
 const Navbar = () => {
     return (
@@ -11,17 +12,21 @@ const Navbar = () => {
                 </div>
                 <div className="nav-menu">
                     <ul className='flex items-center gap-7'>
+                        <Link to='/'>
+                            <li>
+                                Home
+                            </li>
+                        </Link>
+                        <Link to='/myBookings'>
+                            <li>
+                                My-Bookings
+                            </li>
+                        </Link>
                         <li>
-                            <a href="#" className="text-[rgba(15,15,15,0.7)]">Home</a>
+                            Blogs
                         </li>
                         <li>
-                            <a href="#" className="text-[rgba(15,15,15,0.7)]">My-Bookings</a>
-                        </li>
-                        <li>
-                            <a href="#" className="text-[rgba(15,15,15,0.7)]">Blogs</a>
-                        </li>
-                        <li>
-                            <a href="#" className="text-[rgba(15,15,15,0.7)]">Contact Us</a>
+                            Contact Us
                         </li>
                     </ul>
                 </div>

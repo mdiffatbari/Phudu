@@ -1,5 +1,6 @@
 import React from 'react';
 import bannerImage from '../../assets/banner-img-1.png'
+import bannerImage2 from '../../assets/banner2.jpg'
 
 const Banner = () => {
     return (
@@ -13,7 +14,7 @@ const Banner = () => {
                 </div>
                 <div className="banner-image flex gap-4 w-[400px] justify-center mx-auto">
                     <img className='' src={bannerImage} alt="" />
-                    <img className='' src={bannerImage} alt="" />
+                    <img className='rounded-lg' src={bannerImage2} alt="" />
                 </div>
             </div>
         </div>
