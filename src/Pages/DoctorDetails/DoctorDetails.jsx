@@ -1,7 +1,8 @@
 import React from 'react';
-import { useLoaderData, useParams } from 'react-router';
+import { useLoaderData, useNavigate, useParams } from 'react-router';
 import { AiOutlineExclamationCircle } from "react-icons/ai";
 import { addToDB } from '../../utility/addToDB';
+import { ToastContainer, toast } from 'react-toastify';
 
 const DoctorDetails = () => {
     const { id } = useParams();
@@ -10,10 +11,15 @@ const DoctorDetails = () => {
     const singleDoctor = data.find(doctor => doctor.id === doctorId)
 
     const { image, name, education, workingHospital, registrationNumber, fee, availableDays } = singleDoctor;
+    const navigate = useNavigate();
 
 
     const handleBooking = id =>{
         addToDB(id);
+        toast.success(`${name}'s appointment has been booked!`);
+        setTimeout(() => {
+            navigate("/myBookings");
+        }, 900);
     }
 
     return (
@@ -65,7 +71,7 @@ const DoctorDetails = () => {
                     <AiOutlineExclamationCircle color="#FFA000" />
                     <p className='text-[#FFA000]'>Due to high patient volume, we are currently accepting appointments for today only. We appreciate your understanding and cooperation.</p>
                     </div>
-
+                    <ToastContainer />
                     <button onClick={()=>handleBooking(id)} className="btn btn-primary w-full rounded-4xl mt-5">Book Appointment Now</button>
 
                 </div>

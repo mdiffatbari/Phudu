@@ -23,4 +23,10 @@ const addToDB = (id) => {
     }
 }
 
-export {addToDB, getStroedItem};
+const removeFromDB = (id) => {
+    const storedItemData = getStroedItem();
+    const updatedData = storedItemData.filter(item => item.toString() !== id.toString());
+    localStorage.setItem("bookings", JSON.stringify(updatedData));
+};
+
+export {addToDB, getStroedItem, removeFromDB};

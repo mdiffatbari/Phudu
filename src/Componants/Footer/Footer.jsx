@@ -4,6 +4,8 @@ import Facebook from '../../assets/facebook.png'
 import X from '../../assets/twitter.png'
 import LinkedIn from '../../assets/linkedin.png'
 import Youtube from '../../assets/youtube.png'
+import { NavLink } from 'react-router-dom';
+import './Footer.css'
 
 const Footer = () => {
     return (
@@ -17,18 +19,18 @@ const Footer = () => {
                 </div>
                 <div className="footer-menu">
                     <ul className='flex items-center gap-7'>
-                        <li>
-                            <a href="#" className="text-[rgba(15,15,15,0.7)]">Home</a>
-                        </li>
-                        <li>
-                            <a href="#" className="text-[rgba(15,15,15,0.7)]">My-Bookings</a>
-                        </li>
-                        <li>
-                            <a href="#" className="text-[rgba(15,15,15,0.7)]">Blogs</a>
-                        </li>
-                        <li>
-                            <a href="#" className="text-[rgba(15,15,15,0.7)]">Contact Us</a>
-                        </li>
+                        <NavLink to='/' className="nav-link">
+                            <li>Home</li>
+                        </NavLink>
+                        <NavLink to='/myBookings' className="nav-link">
+                            <li>My-Bookings</li>
+                        </NavLink>
+                        <NavLink to='/blogs' className="nav-link">
+                            <li>Blogs</li>
+                        </NavLink>
+                        <NavLink to='/Contact' className="nav-link">
+                            <li>Contact Us</li>
+                        </NavLink>
                     </ul>
                 </div>
 
@@ -38,10 +40,10 @@ const Footer = () => {
                 </div>
 
                 <div className="footer-social-icons flex justify-center gap-4">
-                    <a href="https://www.google.com/" target='blank'><img className='w-7' src={Facebook} alt="" /></a>
-                    <a href="https://www.google.com/" target='blank'><img className='w-7' src={X} alt="" /></a>
-                    <a href="https://www.google.com/" target='blank'><img className='w-7' src={LinkedIn} alt="" /></a>
-                    <a href="https://www.google.com/" target='blank'><img className='w-7' src={Youtube} alt="" /></a>
+                    <a href="https://www.facebook.com/" target='blank'><img className='w-7' src={Facebook} alt="" /></a>
+                    <a href="https://x.com/" target='blank'><img className='w-7' src={X} alt="" /></a>
+                    <a href="https://www.linkedin.com/" target='blank'><img className='w-7' src={LinkedIn} alt="" /></a>
+                    <a href="https://www.youtube.com/" target='blank'><img className='w-7' src={Youtube} alt="" /></a>
                 </div>
             </div>
         </div>

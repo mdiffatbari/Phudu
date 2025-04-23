@@ -1,36 +1,68 @@
-import React, { Component } from 'react';
 import {
     createBrowserRouter,
-} from "react-router";
+} from "react-router-dom";
 import Root from '../Pages/Root/Root';
 import ErrorPage from '../Pages/ErrorPage/ErrorPage';
 import Home from '../Pages/Home/Home';
 import MyBookings from '../Pages/MyBookings/MyBookings';
 import DoctorDetails from '../Pages/DoctorDetails/DoctorDetails';
+import Blogs from '../Pages/Blogs/Blogs';
+import Contact from '../Pages/Contact/Contact';
+import DoctorError from "../Pages/DoctorError/DoctorError";
+
+const loadDoctorData = async () => {
+    try {
+        const res = await fetch('/doctorData.json');
+        if (!res.ok) throw new Error("Failed to fetch");
+        return await res.json();
+    } catch (err) {
+        console.error("Error fetching doctor data:", err.message);
+        throw new Response("Doctor data not found", { status: 500 });
+    }
+};
+
+const loadBlogData = async () => {
+    try {
+        const res = await fetch('/blogData.json');
+        if (!res.ok) throw new Error("Failed to fetch");
+        return await res.json();
+    } catch (err) {
+        throw new Response("Blog data not found", { status: 500 });
+    }
+};
 
 export const router = createBrowserRouter([
     {
         path: "/",
         Component: Root,
-        errorElement: <ErrorPage></ErrorPage>,
+        errorElement: <ErrorPage />,
         children: [
             {
                 index: true,
-                loader: () => fetch('doctorData.json'),
-                path: "/",
+                loader: loadDoctorData,
                 Component: Home
             },
             {
                 path: "/myBookings",
-                loader: () => fetch('doctorData.json'),
+                loader: loadDoctorData,
                 Component: MyBookings
             },
             {
+                path: "/blogs",
+                loader: loadBlogData,
+                Component: Blogs
+            },
+            {
+                path: "/contact",
+                loader: loadBlogData,
+                Component: Contact
+            },
+            {
                 path: "/doctorDetails/:id",
-                loader: () => fetch('doctorData.json'),
-                Component: DoctorDetails
+                loader: loadDoctorData,
+                Component: DoctorDetails,
+                errorElement: <DoctorError></DoctorError>
             }
-
         ]
-    },
+    }
 ]);
