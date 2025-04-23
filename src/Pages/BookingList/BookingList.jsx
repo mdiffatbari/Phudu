@@ -1,15 +1,22 @@
 import React from 'react';
 
 const BookingList = ({singleDoctor}) => {
-    const{name} = singleDoctor;
+    const{name, fee, education} = singleDoctor;
     return (
         <div>
-            <div className="booking-list-inner">
-                <h1>My Today Appointments</h1>
-                <p>Our platform connects you with verified, experienced doctors across various specialties — all at your convenience.</p>
-                <div className="booking-serial">
-                    
+            <div className="booking-list-inner p-10 mb-5 w-11/12 mx-auto rounded-2xl bg-white">
+                <div className="booking-serial flex justify-between items-center">
+                    <div className="doctor-name">
+                        <h1 className='font-bold'>{name}</h1>
+                        <p>{education}</p>
+                    </div>
+                    <div className="fee">
+                    <p className=' text-gray-500'>Appointment Fee : {fee} Taka + Vat</p>
+                    </div>
+                
                 </div>
+                <div className="w-full border-t-2 border-dashed border-gray-200 mx-auto my-5"></div>
+                <button className="btn btn-outline btn-error w-full rounded-4xl">Cancel Appointment</button>
             </div>
         </div>
     );

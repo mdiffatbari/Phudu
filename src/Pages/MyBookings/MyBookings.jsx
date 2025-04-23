@@ -26,8 +26,14 @@ const MyBookings = () => {
                         </div>
                     </div>
                 ) : (
-                    myBookings.map(b => <BookingList key={b.id} singleDoctor={b} />)
-                )
+                    <>
+                    <h1 className='text-3xl font-semibold mb-4 text-center mt-8'>My Today Appointments</h1>
+                    <p className='text-gray-500 mb-6 text-center'>Our platform connects you with verified, experienced doctors across various specialties — all at your convenience.</p>
+                    {
+                        myBookings.map(b => <BookingList key={b.id} singleDoctor={b} />)
+                    }
+                </>
+            )
             }
         </div>
     );
