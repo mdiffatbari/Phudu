@@ -22,6 +22,7 @@ export const router = createBrowserRouter([
             },
             {
                 path: "/myBookings",
+                loader: () => fetch('doctorData.json'),
                 Component: MyBookings
             },
             {

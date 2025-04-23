@@ -1,5 +1,7 @@
 import React from 'react';
 import { useLoaderData, useParams } from 'react-router';
+import { AiOutlineExclamationCircle } from "react-icons/ai";
+import { addToDB } from '../../utility/addToDB';
 
 const DoctorDetails = () => {
     const { id } = useParams();
@@ -8,6 +10,12 @@ const DoctorDetails = () => {
     const singleDoctor = data.find(doctor => doctor.id === doctorId)
 
     const { image, name, education, workingHospital, registrationNumber, fee, availableDays } = singleDoctor;
+
+
+    const handleBooking = id =>{
+        addToDB(id);
+    }
+
     return (
         <div className='doctor-profile'>
             <div className="doctor-profile-inner py-12 w-11/12 mx-auto">
@@ -37,7 +45,7 @@ const DoctorDetails = () => {
                         <div className="available-day flex items-center py-2">
                             <h1 className='font-bold mr-2'>Availability</h1>
                             {
-                                availableDays.map((day)=><button className='btn btn-outline btn-warning mr-3 rounded-4xl btn-sm bg-orange-50'>{day}</button>)
+                                availableDays.map((day)=><button key={day} className='btn btn-outline btn-warning mr-3 rounded-4xl btn-sm bg-orange-50'>{day}</button>)
                             }
                         </div>
                         <p className='font-bold'>Consultation Fee: <span className='font-bold text-[#176AE5]'>Taka: {fee} </span><span className='text-gray-400 font-normal'>(incl. Vat)</span> <span className=' text-[#176AE5] font-normal'>Per consultation</span></p>
@@ -49,10 +57,17 @@ const DoctorDetails = () => {
                     <div className="w-full border-t-2 border-dashed border-gray-200 mx-auto my-2"></div>
                     <div className="availability flex justify-between items-center py-3">
                         <h1 className='font-bold'>Availability</h1>
-                        <button className='btn btn-outline btn-warning rounded-4xl btn-sm'>Doctor Available Today</button>
+                        <button className='btn btn-outline bg-green-100 border-green-500 text-green-500 rounded-4xl btn-sm'>Doctor Available Today</button>
                     </div>
                     <div className="w-full border-t-1 border-gray-200 mx-auto my-2"></div>
-                    <button className='btn btn-outline btn-warning mr-3 rounded-4xl btn-sm bg-orange-50'>pageeee</button>
+                    
+                    <div className="warning-message flex items-center gap-2 bg-[#ffa2002c] rounded-2xl p-1 justify-center mt-4">
+                    <AiOutlineExclamationCircle color="#FFA000" />
+                    <p className='text-[#FFA000]'>Due to high patient volume, we are currently accepting appointments for today only. We appreciate your understanding and cooperation.</p>
+                    </div>
+
+                    <button onClick={()=>handleBooking(id)} className="btn btn-primary w-full rounded-4xl mt-5">Book Appointment Now</button>
+
                 </div>
 
             </div>
