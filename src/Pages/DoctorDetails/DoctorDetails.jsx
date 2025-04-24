@@ -10,7 +10,7 @@ const DoctorDetails = () => {
     const data = useLoaderData()
     const singleDoctor = data.find(doctor => doctor.id === doctorId)
 
-    const { image, name, education, workingHospital, registrationNumber, fee, availableDays } = singleDoctor;
+    const { image, name, education, workingHospital, registrationNumber, fee, availableDays, speciality, designation } = singleDoctor;
     const navigate = useNavigate();
 
 
@@ -36,8 +36,8 @@ const DoctorDetails = () => {
                         <img className='rounded-2xl' src={image} alt="" />
                     </div>
                     <div className="right-content w-[60%]">
-                        <h1 className='text-3xl font-semibold'>{name}</h1>
-                        <p className='text-gray-400 mb-3'>{education}</p>
+                        <h1 className='text-3xl font-semibold'>{name} <span className='text-gray-400 font-normal'>({designation})</span></h1>
+                        <p className='text-gray-400 mb-3'> <span>{education}</span> - <span>{speciality}</span> </p>
                         <p className='text-gray-400'>Working at </p>
                         <h1 className='font-bold'>{workingHospital}</h1>
                         <div className="w-full border-t-2 border-dashed border-gray-200 mx-auto my-2"></div>

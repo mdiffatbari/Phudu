@@ -2,7 +2,7 @@ import React from 'react';
 import { Link } from 'react-router';
 
 const Doctor = ({ singleDoctor }) => {
-    const { name, image, education, experience, registrationNumber, id } = singleDoctor;
+    const { name, image, education, experience, registrationNumber, id, speciality } = singleDoctor;
     return (
         <div className='doctor-item'>
 
@@ -21,7 +21,7 @@ const Doctor = ({ singleDoctor }) => {
                         <button className="btn btn-outline btn-primary rounded-4xl ml-2 btn-sm bg-blue-50 hover:text-blue-700">{experience} experience</button>
                         </div>
                         <h2 className="card-title font-bold">{name}</h2>
-                        <p>{education}</p>
+                        <p><span>{education}</span> - <span>{speciality}</span></p>
                         {/* ==========border========== */}
                         <div className="w-full border-t-2 border-dashed border-gray-200 mx-auto my-2"></div>
 

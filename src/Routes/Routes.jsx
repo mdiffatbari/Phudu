@@ -9,6 +9,14 @@ import DoctorDetails from '../Pages/DoctorDetails/DoctorDetails';
 import Blogs from '../Pages/Blogs/Blogs';
 import Contact from '../Pages/Contact/Contact';
 import DoctorError from "../Pages/DoctorError/DoctorError";
+import ErrorLayout from "../Pages/ErrorLayout/ErrorLayout";
+
+
+const renderWithErrorLayout = (element) => (
+    <ErrorLayout>
+        {element}
+    </ErrorLayout>
+);
 
 const loadDoctorData = async () => {
     try {
@@ -35,7 +43,7 @@ export const router = createBrowserRouter([
     {
         path: "/",
         Component: Root,
-        errorElement: <ErrorPage />,
+        errorElement: renderWithErrorLayout(<ErrorPage />),
         children: [
             {
                 index: true,

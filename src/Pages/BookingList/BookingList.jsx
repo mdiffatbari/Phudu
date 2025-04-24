@@ -2,7 +2,7 @@ import React from 'react';
 import { toast } from 'react-toastify';
 
 const BookingList = ({ singleDoctor, onCancel }) => {
-    const { name, fee, education, id } = singleDoctor;
+    const { name, fee, education, id, speciality } = singleDoctor;
 
     const handleCancel = () => {
         onCancel(id);
@@ -15,7 +15,7 @@ const BookingList = ({ singleDoctor, onCancel }) => {
                 <div className="booking-serial flex justify-between items-center">
                     <div className="doctor-name">
                         <h1 className='font-bold'>{name}</h1>
-                        <p>{education}</p>
+                        <p>{education}-{speciality}</p>
                     </div>
                     <div className="fee">
                         <p className=' text-gray-500'>Appointment Fee : {fee} Taka + Vat</p>
