@@ -1,27 +1,24 @@
 const getStroedItem = () => {
-    const stroedItemSTR = localStorage.getItem("bookings")
+    const stroedItemSTR = localStorage.getItem("bookings");
 
-    if(stroedItemSTR){
-        const stroedItemData = JSON.parse(stroedItemSTR);
-        return stroedItemData;
-    }
-    else{
+    if (stroedItemSTR) {
+        return JSON.parse(stroedItemSTR);
+    } else {
         return [];
     }
-}
+};
 
 const addToDB = (id) => {
-    const stroedItemData = getStroedItem();
+    const storedItemData = getStroedItem();
 
-    if(stroedItemData.includes(id)){
-        alert("Nooooooooooooo");
+    if (storedItemData.includes(id)) {
+        return { success: false, message: "You have already booked this doctor." };
+    } else {
+        storedItemData.push(id);
+        localStorage.setItem("bookings", JSON.stringify(storedItemData));
+        return { success: true };
     }
-    else{
-        stroedItemData.push(id);
-        const data = JSON.stringify(stroedItemData);
-        localStorage.setItem("bookings", data)
-    }
-}
+};
 
 const removeFromDB = (id) => {
     const storedItemData = getStroedItem();
@@ -29,4 +26,4 @@ const removeFromDB = (id) => {
     localStorage.setItem("bookings", JSON.stringify(updatedData));
 };
 
-export {addToDB, getStroedItem, removeFromDB};
+export { addToDB, getStroedItem, removeFromDB };
