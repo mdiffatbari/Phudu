@@ -62,7 +62,6 @@ export const router = createBrowserRouter([
             },
             {
                 path: "/contact",
-                loader: loadBlogData,
                 Component: Contact
             },
             {
